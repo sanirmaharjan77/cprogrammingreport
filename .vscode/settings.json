@@ -1,0 +1,5 @@
+{
+    "C_Cpp.default.compilerPath": "/usr/bin/clang",
+    "debug.terminal.clearBeforeReusing": true,
+    "code-runner.clearPreviousOutput": true
+}
